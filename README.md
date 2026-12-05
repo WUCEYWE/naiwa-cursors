@@ -24,6 +24,22 @@
 
 恢复默认：鼠标属性 → 指针 → 方案改回「Windows 默认」即可。
 
+## 重新生成光标
+
+修改 `manifest.json` 的热点或替换 `cursor_assets/masters/*.png` 母版后，用下面的命令重新生成 17 个 `.cur`：
+
+```powershell
+python generate_cursors.py --force
+```
+
+`--force` 表示允许覆盖项目根目录已有的 `.cur`；确认只想检查配置与现有文件是否一致时，用：
+
+```powershell
+python generate_cursors.py --check
+```
+
+脚本依赖 Pillow（`python -m pip install Pillow`），会按 `manifest.json` 中的 `static_cur_sizes` 和 `hotspot_256` 生成对应的多尺寸 32bpp CUR。也可以 `--output <目录>` 生成到别处，或 `--sizes 16,32,48,64,128,256` 临时指定尺寸档位。
+
 ## 文件说明
 
 | 路径 | 说明 |
@@ -35,7 +51,7 @@
 | `总览.png` | 17 状态视觉总览，红色十字为热点位置 |
 | `双击安装.bat` / `install-cursors.ps1` | 一键安装脚本 |
 | `右键安装.inf` | 右键安装方案注册 |
-| `使用说明.txt` | 原始随包说明 |
+| `generate_cursors.py` | 从母版与 manifest 重新生成/校验 CUR 的脚本 |
 
 ## 热点口径
 
