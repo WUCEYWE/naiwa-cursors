@@ -28,8 +28,8 @@
       "legacy_short_name": "pointer.cur",
       "meme_form": "抱着深灰大箭头",
       "hotspot_256": [
-        18,
-        18
+        21,
+        5
       ],
       "animated_suggested": false
     },
@@ -43,8 +43,8 @@
       "legacy_short_name": "beam.cur",
       "meme_form": "抱 I 形光标、托腮思考",
       "hotspot_256": [
-        128,
-        128
+        106,
+        123
       ],
       "animated_suggested": false
     },
@@ -58,8 +58,8 @@
       "legacy_short_name": "link.cur",
       "meme_form": "伸手指向左上方",
       "hotspot_256": [
-        18,
-        18
+        2,
+        43
       ],
       "animated_suggested": false
     },
@@ -88,8 +88,8 @@
       "legacy_short_name": "vert.cur",
       "meme_form": "攀着上下双向箭头",
       "hotspot_256": [
-        128,
-        128
+        103,
+        118
       ],
       "animated_suggested": false
     },
@@ -103,8 +103,8 @@
       "legacy_short_name": "horz.cur",
       "meme_form": "两臂拉开左右双向箭头",
       "hotspot_256": [
-        128,
-        128
+        129,
+        123
       ],
       "animated_suggested": false
     },
@@ -118,8 +118,8 @@
       "legacy_short_name": "dgn1.cur",
       "meme_form": "斜拽 ↖↘ 双向箭头",
       "hotspot_256": [
-        128,
-        128
+        96,
+        114
       ],
       "animated_suggested": false
     },
@@ -133,8 +133,8 @@
       "legacy_short_name": "dgn2.cur",
       "meme_form": "斜拽 ↙↗ 双向箭头",
       "hotspot_256": [
-        128,
-        128
+        108,
+        120
       ],
       "animated_suggested": false
     },
@@ -148,8 +148,8 @@
       "legacy_short_name": "move.cur",
       "meme_form": "张开大手掌（画布抓手）",
       "hotspot_256": [
-        128,
-        128
+        56,
+        67
       ],
       "animated_suggested": false
     },
@@ -163,8 +163,8 @@
       "legacy_short_name": "help.cur",
       "meme_form": "抱箭头 + 大问号",
       "hotspot_256": [
-        18,
-        18
+        69,
+        3
       ],
       "animated_suggested": false
     },
@@ -179,7 +179,7 @@
       "meme_form": "倒立、红色禁止符",
       "hotspot_256": [
         126,
-        123
+        113
       ],
       "animated_suggested": false
     },
@@ -193,7 +193,7 @@
       "legacy_short_name": "busy.cur",
       "meme_form": "蓝环带时钟指针、捧腹大笑",
       "hotspot_256": [
-        75,
+        74,
         138
       ],
       "animated_suggested": true
@@ -208,8 +208,8 @@
       "legacy_short_name": "alternate.cur",
       "meme_form": "头顶向上箭头",
       "hotspot_256": [
-        128,
-        18
+        122,
+        1
       ],
       "animated_suggested": false
     },
@@ -224,7 +224,7 @@
       "meme_form": "戴眼镜抱十字准星",
       "hotspot_256": [
         128,
-        128
+        148
       ],
       "animated_suggested": false
     },
@@ -238,8 +238,8 @@
       "legacy_short_name": "handwriting.cur",
       "meme_form": "抱着大铅笔",
       "hotspot_256": [
-        18,
-        18
+        0,
+        48
       ],
       "animated_suggested": false
     },
@@ -253,8 +253,8 @@
       "legacy_short_name": "pin.cur",
       "meme_form": "手形 + 定位针",
       "hotspot_256": [
-        125,
-        238
+        41,
+        20
       ],
       "animated_suggested": false
     },
@@ -268,8 +268,8 @@
       "legacy_short_name": "person.cur",
       "meme_form": "手形 + 小人",
       "hotspot_256": [
-        128,
-        128
+        106,
+        5
       ],
       "animated_suggested": false
     }
